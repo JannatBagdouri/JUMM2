@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="loading-container">
+    <div class="loading-wrapper">
+        <div class="logo-animation">
+            <svg class="phone-icon" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Phone body -->
+                <rect x="30" y="20" width="140" height="260" rx="15" fill="none" stroke="#7C3AED" stroke-width="4"/>
+                <!-- Notch -->
+                <rect x="70" y="20" width="60" height="20" rx="5" fill="#7C3AED"/>
+                <!-- Screen -->
+                <rect x="40" y="45" width="120" height="225" fill="#F3E8FF"/>
+                <!-- Message lines -->
+                <line x1="50" y1="70" x2="140" y2="70" stroke="#7C3AED" stroke-width="2"/>
+                <line x1="50" y1="85" x2="130" y2="85" stroke="#7C3AED" stroke-width="2"/>
+                <line x1="50" y1="100" x2="110" y2="100" stroke="#7C3AED" stroke-width="2"/>
+            </svg>
+        </div>
+        
+        <h1>Early Relapse Detection</h1>
+        <p class="subtitle">Monitor mental health using AI language analysis</p>
+        
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+        </div>
+        
+        <p class="loading-text">Loading your dashboard...</p>
+        
+        <div class="auth-buttons">
+            <a href="{{ url_for('main.login') }}" class="btn btn-primary">Sign In</a>
+            <a href="{{ url_for('main.signup') }}" class="btn btn-secondary">Create Account</a>
+        </div>
+    </div>
+</div>
+
+<style>
+.loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.loading-wrapper {
+    text-align: center;
+    max-width: 400px;
+}
+
+.logo-animation {
+    margin-bottom: 40px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.phone-icon {
+    width: 120px;
+    height: 180px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    opacity: 0.9;
+    margin-bottom: 40px;
+}
+
+.loading-spinner {
+    margin: 40px 0;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    border-top: 4px solid white;
+    border-radius: 50%;
+    margin: 0 auto;
+    animation: spin 1s linear infinite;
+}
+
+.loading-text {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 40px;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: white;
+    color: #7C3AED;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+</style>
+{% endblock %}

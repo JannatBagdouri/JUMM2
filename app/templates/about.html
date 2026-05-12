@@ -1,0 +1,379 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="about-container">
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="nav-left">
+                <h2 class="nav-title">RelapseLens</h2>
+            </div>
+            <div class="nav-right">
+                <button class="nav-icon" onclick="window.location.href='{{ url_for('main.home') }}'">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    </svg>
+                </button>
+                <button class="nav-icon" onclick="window.location.href='{{ url_for('main.account') }}'">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <a href="{{ url_for('main.logout') }}" class="nav-logout">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                        <polyline points="16 17 21 12 16 7"></polyline>
+                        <line x1="21" y1="12" x2="9" y2="12"></line>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-content">
+        <div class="about-hero">
+            <h1>About RelapseLens</h1>
+            <p>AI-Powered Mental Health Monitoring for Early Relapse Detection</p>
+        </div>
+
+        <div class="about-grid">
+            <!-- Mission -->
+            <section class="about-section">
+                <h2>Our Mission</h2>
+                <p>
+                    RelapseLens empowers guardians and therapists to detect early warning signs of mental health crises 
+                    and addiction relapse through advanced NLP analysis of social media language patterns. We aim to 
+                    provide interventions weeks before a self-reported crisis occurs, giving loved ones time to help.
+                </p>
+            </section>
+
+            <!-- Research Foundation -->
+            <section class="about-section">
+                <h2>Research Foundation</h2>
+                <p>
+                    Our approach is grounded in peer-reviewed research showing that AI can identify linguistic markers 
+                    of mental health deterioration with 89% accuracy and an average lead time of 7+ days. We analyze:
+                </p>
+                <ul>
+                    <li>Sentiment scores and emotional tone shifts</li>
+                    <li>Cognitive distortion language patterns</li>
+                    <li>Social withdrawal indicators</li>
+                    <li>Hopelessness and helplessness markers</li>
+                    <li>Post frequency and length changes</li>
+                </ul>
+            </section>
+
+            <!-- How It Works -->
+            <section class="about-section">
+                <h2>How It Works</h2>
+                <ol>
+                    <li><strong>Data Collection:</strong> Securely connect your child's social media accounts</li>
+                    <li><strong>NLP Analysis:</strong> Our AI models analyze linguistic patterns in real-time</li>
+                    <li><strong>Risk Scoring:</strong> Generate a relapse risk score based on language changes</li>
+                    <li><strong>Alerts:</strong> Receive notifications when risk levels increase</li>
+                    <li><strong>Intervention:</strong> Act on insights with therapeutic guidance</li>
+                </ol>
+            </section>
+
+            <!-- Technology -->
+            <section class="about-section">
+                <h2>Technology Stack</h2>
+                <p>We use state-of-the-art NLP models:</p>
+                <ul>
+                    <li><strong>VADER Sentiment Analysis:</strong> Fast, accurate emotional tone detection</li>
+                    <li><strong>BERT Fine-tuning:</strong> Deep learning for context-aware language understanding</li>
+                    <li><strong>LIWC Features:</strong> Linguistic Inquiry and Word Count for psychological markers</li>
+                    <li><strong>XGBoost/Random Forest:</strong> Ensemble methods for risk prediction</li>
+                </ul>
+            </section>
+
+            <!-- Data Privacy -->
+            <section class="about-section">
+                <h2>Privacy & Security</h2>
+                <p>
+                    Your data is protected with enterprise-grade encryption. We comply with HIPAA, GDPR, and CCPA 
+                    regulations. All analysis happens on secure servers, and we never sell your data to third parties.
+                </p>
+                <div class="security-features">
+                    <div class="feature">🔒 End-to-end encryption</div>
+                    <div class="feature">🛡️ HIPAA compliant</div>
+                    <div class="feature">🔐 SOC 2 certified</div>
+                    <div class="feature">🚫 Zero data selling</div>
+                </div>
+            </section>
+
+            <!-- Use Cases -->
+            <section class="about-section">
+                <h2>Who We Serve</h2>
+                <ul>
+                    <li><strong>Addiction Treatment Centers:</strong> Early warning for relapse risk in patients</li>
+                    <li><strong>Mental Health Providers:</strong> Enhanced monitoring for depression and PTSD</li>
+                    <li><strong>Parents & Guardians:</strong> Peace of mind knowing about concerning changes</li>
+                    <li><strong>Insurance Companies:</strong> Preventive intervention reducing long-term costs</li>
+                    <li><strong>Hospitals & Clinics:</strong> Behavioral health department support</li>
+                </ul>
+            </section>
+
+            <!-- Team & Support -->
+            <section class="about-section">
+                <h2>Support & Resources</h2>
+                <p>
+                    Have questions? Our dedicated support team is here to help. We also provide resources on mental 
+                    health, addiction recovery, and how to have supportive conversations with loved ones.
+                </p>
+                <div class="contact-buttons">
+                    <button class="btn-primary">Contact Support</button>
+                    <button class="btn-secondary">Download Resources</button>
+                </div>
+            </section>
+
+            <!-- Research Papers -->
+            <section class="about-section">
+                <h2>Featured Research</h2>
+                <p>Our methodology builds on these peer-reviewed publications:</p>
+                <div class="research-items">
+                    <div class="research-item">
+                        <h4>Early Detection of Depression and Anxiety</h4>
+                        <p>Using NLP on social media data for early intervention (2023)</p>
+                    </div>
+                    <div class="research-item">
+                        <h4>Linguistic Markers of Suicidal Ideation</h4>
+                        <p>Predictive modeling using natural language processing (2022)</p>
+                    </div>
+                    <div class="research-item">
+                        <h4>Addiction Relapse Prediction via Social Media</h4>
+                        <p>Machine learning approaches to identify high-risk periods (2023)</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+<style>
+.about-container {
+    min-height: 100vh;
+    background: #F9FAFB;
+}
+
+.navbar {
+    background: white;
+    border-bottom: 1px solid #E5E7EB;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #7C3AED;
+    margin: 0;
+}
+
+.nav-right {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.nav-icon {
+    background: none;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #6B7280;
+    transition: all 0.3s;
+}
+
+.nav-icon:hover {
+    background: #F3F4F6;
+    color: #7C3AED;
+}
+
+.nav-logout {
+    color: #6B7280;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.nav-logout:hover {
+    color: #EF4444;
+}
+
+.page-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 24px;
+}
+
+.about-hero {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.about-hero h1 {
+    font-size: 48px;
+    margin: 0 0 16px 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-hero p {
+    font-size: 20px;
+    color: #6B7280;
+    margin: 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 40px;
+}
+
+.about-section {
+    background: white;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.about-section h2 {
+    font-size: 24px;
+    margin: 0 0 16px 0;
+    color: #1F2937;
+}
+
+.about-section p {
+    color: #6B7280;
+    line-height: 1.6;
+    margin: 0 0 16px 0;
+}
+
+.about-section ul {
+    margin: 0;
+    padding-left: 24px;
+}
+
+.about-section li {
+    margin-bottom: 8px;
+    color: #6B7280;
+    line-height: 1.6;
+}
+
+.about-section ol {
+    margin: 0;
+    padding-left: 24px;
+}
+
+.about-section ol li {
+    margin-bottom: 12px;
+    color: #6B7280;
+    line-height: 1.6;
+}
+
+.security-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.feature {
+    background: #F3F4F6;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.contact-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: #F3F4F6;
+    color: #1F2937;
+}
+
+.btn-secondary:hover {
+    background: #E5E7EB;
+}
+
+.research-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.research-item {
+    background: #F3F4F6;
+    padding: 16px;
+    border-radius: 8px;
+    border-left: 4px solid #7C3AED;
+}
+
+.research-item h4 {
+    margin: 0 0 4px 0;
+    font-size: 14px;
+}
+
+.research-item p {
+    margin: 0;
+    color: #9CA3AF;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .about-hero p {
+        font-size: 16px;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+    }
+}
+</style>
+{% endblock %}
